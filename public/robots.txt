@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://charandzins.pages.dev/sitemap.xml
